@@ -7,4 +7,4 @@ This is the requirements/summary of the functionality that nibetaseries should h
 - output will be a 2D roi-roi fisher's r->z correlation matrix (an adjacency matrix)
 - group level analysis will generate one row per subject with BIDs key-value pairs
 - preprocessing will only come from the confounds file (additional preprocessing will either have to be dropped into the fmriprep directory or a directory with a similar structure).
-- the events.tsv will come from the BIDS directory
+- the events.tsv will come from the BIDS directory (no current plans of events.tsv editing)
